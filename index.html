@@ -1,0 +1,3895 @@
+    <!doctype html>
+
+        <html lang="ar" dir="rtl">
+
+        <head>
+
+            <meta charset="UTF-8" />
+
+            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+            <meta
+
+            name="description"
+
+            content="كورس Mys أوفلاين لتطوير 6 مهارات أساسية تساعدك في حياتك وشغلك: إدارة الوقت، التفاوض، حل المشكلات، العمل الجماعي، التواصل، والعرض والتقديم."
+
+            />
+
+            <meta name="theme-color" content="#C8FF2E" />
+
+            <title>Mys | Make Yourself</title>
+
+            <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+            <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+            <link
+
+            href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap"
+
+            rel="stylesheet"
+
+            />
+
+            <style>
+
+                :root {
+
+                --primary: #9cc629;
+
+                --primary-dark: #A6D91A;
+
+                --primary-soft: #F3FFD6;
+
+                --primary-text: #587300;
+
+                --ink: #191919;
+
+                --muted: #000000;
+
+                --line: #E1E9CF;
+
+                --surface: #ffffff;
+
+                --surface-soft: #FBFFF3;
+
+                --dark: #191512;
+
+                --radius-sm: 14px;
+
+                --radius-md: 24px;
+
+                --radius-lg: 34px;
+
+                --shadow: 0 24px 70px rgba(38, 52, 18, 0.1);
+
+                --container: 1160px;
+
+                }
+
+                * {
+
+                box-sizing: border-box;
+
+                }
+
+                html {
+
+                scroll-behavior: smooth;
+
+                scroll-padding-top: 100px;
+
+                }
+
+                body {
+
+                margin: 0;
+
+                color: var(--ink);
+
+                background: var(--surface);
+
+                font-family: "Cairo", Tahoma, Arial, sans-serif;
+
+                font-size: 16px;
+
+                line-height: 1.8;
+
+                -webkit-font-smoothing: antialiased;
+
+                }
+
+                body,
+
+                button,
+
+                a {
+
+                font-family: "Cairo", Tahoma, Arial, sans-serif;
+
+                }
+
+                img,
+
+                video {
+
+                display: block;
+
+                max-width: 100%;
+
+                }
+
+                a {
+
+                color: inherit;
+
+                text-decoration: none;
+
+                }
+
+                h1,
+
+                h2,
+
+                h3,
+
+                p {
+
+                margin-top: 0;
+
+                }
+
+                h1,
+
+                h2,
+
+                h3 {
+
+                line-height: 1.35;
+
+                }
+
+                .container {
+
+                width: min(calc(100% - 40px), var(--container));
+
+                margin-inline: auto;
+
+                }
+
+                .section {
+
+                padding-block: 110px;
+
+                }
+
+                .skip-link {
+
+                position: fixed;
+
+                top: 8px;
+
+                right: 8px;
+
+                z-index: 1000;
+
+                padding: 10px 16px;
+
+                color: #fff;
+
+                background: var(--dark);
+
+                border-radius: 10px;
+
+                transform: translateY(-160%);
+
+                }
+
+                .skip-link:focus {
+
+                transform: translateY(0);
+
+                }
+
+                .site-header {
+
+                position: sticky;
+
+                top: 0;
+
+                z-index: 100;
+
+                background: rgba(255, 255, 255, 0.88);
+
+                border-bottom: 1px solid rgba(234, 223, 217, 0.8);
+
+                backdrop-filter: blur(16px);
+
+                }
+
+                .header-inner {
+
+                min-height: 78px;
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: space-between;
+
+                gap: 28px;
+
+                }
+
+                .brand {
+
+                display: inline-flex;
+
+                align-items: center;
+
+                gap: 10px;
+
+                }
+
+                .brand-mark {
+
+                width: 42px;
+
+                height: 42px;
+
+                display: grid;
+
+                place-items: center;
+
+                color: var(--ink);
+
+                background: var(--primary);
+
+                border-radius: 12px;
+
+                font-weight: 900;
+
+                transform: rotate(-7deg);
+
+                }
+
+                .brand-copy {
+
+                display: grid;
+
+                line-height: 1.15;
+
+                }
+
+                .brand-copy strong {
+
+                font-size: 1.08rem;
+
+                font-weight: 900;
+
+                }
+
+                .brand-copy small {
+
+                color: var(--muted);
+
+                font-size: 0.72rem;
+
+                }
+
+                .main-nav {
+
+                display: flex;
+
+                align-items: center;
+
+                gap: 22px;
+
+                color: #4c4846;
+
+                font-size: 0.9rem;
+
+                font-weight: 700;
+
+                }
+
+                .main-nav a {
+
+                transition: color 180ms ease;
+
+                }
+
+                .main-nav a:hover,
+
+                .main-nav a:focus-visible {
+
+                color: var(--primary-text);
+
+                }
+
+                .button {
+
+                min-height: 52px;
+
+                display: inline-flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+                gap: 12px;
+
+                padding: 12px 24px;
+
+                border: 1px solid transparent;
+
+                border-radius: 14px;
+
+                font-size: 0.98rem;
+
+                font-weight: 800;
+
+                transition:
+
+                    transform 180ms ease,
+
+                    box-shadow 180ms ease,
+
+                    background-color 180ms ease;
+
+                }
+
+                .button:hover {
+
+                transform: translateY(-2px);
+
+                }
+
+                .button:focus-visible,
+
+                a:focus-visible,
+
+                summary:focus-visible {
+
+                outline: 3px solid rgba(200, 255, 46, 0.3);
+
+                outline-offset: 3px;
+
+                }
+
+                .button-small {
+
+                min-height: 44px;
+
+                padding: 9px 20px;
+
+                color: var(--ink);
+
+                background: var(--primary);
+
+                }
+
+                .button-primary {
+
+                color: var(--ink);
+
+                background: var(--primary);
+
+                box-shadow: 0 14px 34px rgba(200, 255, 46, 0.24);
+
+                }
+
+                .button-primary:hover {
+
+                background: var(--primary-dark);
+
+                box-shadow: 0 18px 38px rgba(200, 255, 46, 0.3);
+
+                }
+
+                .button-outline {
+
+                color: var(--primary-text);
+
+                background: transparent;
+
+                border-color: rgba(200, 255, 46, 0.35);
+
+                }
+
+                .button-outline:hover {
+
+                background: var(--primary-soft);
+
+                }
+
+                .button-light {
+
+                width: 100%;
+
+                color: var(--dark);
+
+                background: #fff;
+
+                box-shadow: 0 14px 30px rgba(43, 60, 16, 0.18);
+
+                }
+
+                .hero {
+
+                position: relative;
+
+                overflow: hidden;
+
+                padding: 100px 0 115px;
+
+                background:
+
+                    linear-gradient(rgba(255, 255, 255, 0.78), rgba(251, 255, 243, 0.96)),
+
+                    radial-gradient(circle at 10% 0%, #E8FFA3 0, transparent 32%);
+
+                }
+
+                .hero::before {
+
+                content: "";
+
+                position: absolute;
+
+                inset: 0;
+
+                pointer-events: none;
+
+                background-image: radial-gradient(rgba(200, 255, 46, 0.11) 1px, transparent 1px);
+
+                background-size: 24px 24px;
+
+                mask-image: linear-gradient(to bottom, #000, transparent 65%);
+
+                }
+
+                .hero-glow {
+
+                position: absolute;
+
+                border-radius: 999px;
+
+                filter: blur(6px);
+
+                pointer-events: none;
+
+                }
+
+                .hero-glow-one {
+
+                width: 380px;
+
+                height: 380px;
+
+                top: 70px;
+
+                left: -180px;
+
+                border: 65px solid rgba(200, 255, 46, 0.08);
+
+                }
+
+                .hero-glow-two {
+
+                width: 180px;
+
+                height: 180px;
+
+                top: 320px;
+
+                right: -80px;
+
+                background: rgba(200, 255, 46, 0.07);
+
+                }
+
+                .hero-content {
+
+                position: relative;
+
+                z-index: 1;
+
+                max-width: 900px;
+
+                text-align: center;
+
+                }
+
+                .eyebrow,
+
+                .section-kicker {
+
+                color: var(--primary-text);
+
+                font-size: 0.88rem;
+
+                font-weight: 800;
+
+                letter-spacing: 0.01em;
+
+                }
+
+                .eyebrow {
+
+                display: inline-flex;
+
+                align-items: center;
+
+                gap: 9px;
+
+                margin-bottom: 22px;
+
+                padding: 8px 15px;
+
+                background: var(--primary-soft);
+
+                border: 1px solid rgba(200, 255, 46, 0.15);
+
+                border-radius: 999px;
+
+                }
+
+                .eyebrow span {
+
+                width: 8px;
+
+                height: 8px;
+
+                background: var(--primary);
+
+                border-radius: 50%;
+
+                box-shadow: 0 0 0 6px rgba(200, 255, 46, 0.12);
+
+                }
+
+                .hero h1 {
+
+                max-width: 840px;
+
+                margin: 0 auto 24px;
+
+                font-size: clamp(2.4rem, 6vw, 5rem);
+
+                font-weight: 900;
+
+                letter-spacing: -0.055em;
+
+                }
+
+                .hero h1 em {
+
+                display: block;
+
+                color: var(--primary-text);
+
+                font-style: normal;
+
+                }
+
+                .hero-lead {
+
+                max-width: 740px;
+
+                margin: 0 auto;
+
+                color: var(--muted);
+
+                font-size: 22px;
+
+                }
+
+                .hero-lead strong {
+
+                color: var(--ink);
+
+                }
+
+                .hero-actions {
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+                gap: 24px;
+
+                margin-top: 36px;
+
+                }
+
+                .text-link {
+
+                padding-block: 8px;
+
+                color: var(--ink);
+
+                border-bottom: 1px solid var(--ink);
+
+                font-weight: 800;
+
+                }
+
+                .hero-points {
+
+                display: flex;
+
+                align-items: center;
+
+                justify-content: center;
+
+                flex-wrap: wrap;
+
+                gap: 12px;
+
+                margin: 34px 0 0;
+
+                padding: 0;
+
+                list-style: none;
+
+                }
+
+                .hero-points li {
+
+                display: inline-flex;
+
+                align-items: center;
+
+                gap: 8px;
+
+                padding: 15px 25px;
+
+                color: #55504d;
+
+                background: rgba(255, 255, 255, 0.85);
+
+                border: 1px solid var(--line);
+
+                border-radius: 999px;
+
+                font-size:20px;
+
+                font-weight: 700;
+
+                }
+
+                .hero-points span {
+
+                color: var(--primary);
+
+                font-weight: 900;
+
+                }
+
+                .hero-video-wrap {
+
+                position: relative;
+
+                z-index: 1;
+
+                margin-top: 82px;
+
+                }
+
+                .video-heading {
+
+                display: flex;
+
+                align-items: flex-end;
+
+                justify-content: space-between;
+
+                gap: 30px;
+
+                margin-bottom: 22px;
+
+                }
+
+                .video-heading h2 {
+
+                margin-bottom: 0;
+
+                font-size: clamp(1.7rem, 3vw, 2.45rem);
+
+                }
+
+                .video-heading p:last-child {
+
+                max-width: 370px;
+
+                margin-bottom: 3px;
+
+                color: var(--muted);
+
+                }
+
+        .section-kicker {
+
+        margin-bottom: 10px;
+
+        }
+
+        .video-shell {
+
+        position: relative;
+
+        aspect-ratio: 16 / 9;
+
+        overflow: hidden;
+
+        background: var(--dark);
+
+        border: 8px solid #fff;
+
+        border-radius: var(--radius-lg);
+
+        box-shadow: var(--shadow);
+
+        }
+
+        .video-shell iframe {
+
+        position: relative;
+
+        z-index: 2;
+
+        width: 100%;
+
+        height: 100%;
+
+        border: 0;
+
+        display: block;
+
+        background: var(--dark);
+
+        }
+
+        .video-placeholder {
+
+        position: absolute;
+
+        inset: 0;
+
+        z-index: 1;
+
+        display: grid;
+
+        place-content: center;
+
+        justify-items: center;
+
+        color: #fff;
+
+        text-align: center;
+
+        background:
+
+            linear-gradient(135deg, rgba(25, 21, 18, 0.97), rgba(33, 48, 12, 0.92)),
+
+            var(--dark);
+
+        }
+
+        .video-placeholder::before,
+
+        .video-placeholder::after {
+
+        content: "";
+
+        position: absolute;
+
+        border: 1px solid rgba(200, 255, 46, 0.28);
+
+        border-radius: 50%;
+
+        }
+
+        .video-placeholder::before {
+
+        width: 420px;
+
+        height: 420px;
+
+        left: -100px;
+
+        top: -220px;
+
+        }
+
+        .video-placeholder::after {
+
+        width: 250px;
+
+        height: 250px;
+
+        right: -70px;
+
+        bottom: -140px;
+
+        }
+
+        .play-icon {
+
+        width: 78px;
+
+        height: 78px;
+
+        display: grid;
+
+        place-items: center;
+
+        margin-bottom: 18px;
+
+        padding-left: 4px;
+
+        color: var(--primary);
+
+        background: #fff;
+
+        border-radius: 50%;
+
+        box-shadow: 0 0 0 12px rgba(255, 255, 255, 0.08);
+
+        font-size: 1.35rem;
+
+        }
+
+        .video-placeholder strong {
+
+        font-size: 1.25rem;
+
+        }
+
+        .video-placeholder small {
+
+        margin-top: 4px;
+
+        color: rgba(255, 255, 255, 0.58);
+
+        direction: ltr;
+
+        }
+
+        .section-heading {
+
+        max-width: 760px;
+
+        margin-bottom: 54px;
+
+        }
+
+        .section-heading.centered {
+
+        margin-inline: auto;
+
+        text-align: center;
+
+        }
+
+        .section-heading h2,
+
+        .about-copy h2,
+
+        .offline-copy h2,
+
+        .faq-intro h2 {
+
+        margin-bottom: 18px;
+
+        font-size: clamp(2rem, 4.5vw, 3.5rem);
+
+        font-weight: 900;
+
+        letter-spacing: -0.035em;
+
+        }
+
+        .section-heading > p:last-child,
+
+        .about-copy > p,
+
+        .offline-copy > p,
+
+        .faq-intro > p {
+
+        color: bl;
+
+        font-size: 1.03rem;
+
+        }
+
+        .pain-section {
+
+        background: #fff;
+
+        }
+
+        .pain-grid {
+
+        display: grid;
+
+        grid-template-columns: repeat(4, 1fr);
+
+        gap: 16px;
+
+        }
+
+        .pain-card {
+
+        min-height: 230px;
+
+        padding: 28px;
+
+        background: var(--surface-soft);
+
+        border: 1px solid var(--line);
+
+        border-radius: var(--radius-md);
+
+        }
+
+        .pain-card > span {
+
+        width: 42px;
+
+        height: 42px;
+
+        display: grid;
+
+        place-items: center;
+
+        margin-bottom: 30px;
+
+        color: var(--primary);
+
+        background: var(--primary-soft);
+
+        border-radius: 12px;
+
+        font-size: 0.82rem;
+
+        font-weight: 900;
+
+        }
+
+        .pain-card h3 {
+
+        margin-bottom: 10px;
+
+        font-size: 1.15rem;
+
+        }
+
+        .pain-card p {
+
+        margin-bottom: 0;
+
+        color: var(--muted);
+
+        font-size: 0.94rem;
+
+        }
+
+        .bridge-message {
+
+        margin-top: 40px;
+
+        padding: 30px 36px;
+
+        text-align: center;
+
+        background: var(--dark);
+
+        border-radius: var(--radius-md);
+
+        }
+
+        .bridge-message p {
+
+        margin-bottom: 4px;
+
+        color: rgba(255, 255, 255, 0.6);
+
+        }
+
+        .bridge-message strong {
+
+        color: #fff;
+
+        font-size: clamp(1.1rem, 2.5vw, 1.45rem);
+
+        }
+
+        .about-section {
+
+        background: var(--surface-soft);
+
+        }
+
+        .about-grid,
+
+        .offline-grid,
+
+        .faq-grid {
+
+        display: grid;
+
+        grid-template-columns: 1fr 1fr;
+
+        align-items: center;
+
+        gap: 80px;
+
+        }
+
+        .about-copy .button {
+
+        margin-top: 16px;
+
+        }
+
+        .transformation-card {
+
+        padding: 34px;
+
+        background: #fff;
+
+        border: 1px solid var(--line);
+
+        border-radius: var(--radius-lg);
+
+        box-shadow: var(--shadow);
+
+        }
+
+        .card-label {
+
+        margin-bottom: 22px;
+
+        color: var(--primary);
+
+        font-size: 0.86rem;
+
+        font-weight: 800;
+
+        }
+
+        .transformation-row {
+
+        display: grid;
+
+        grid-template-columns: 48px 1fr;
+
+        align-items: center;
+
+        gap: 14px;
+
+        padding: 16px;
+
+        background: #f7f5f3;
+
+        border-radius: 16px;
+
+        }
+
+        .transformation-row.active {
+
+        background: var(--primary-soft);
+
+        border: 1px solid rgba(200, 255, 46, 0.15);
+
+        }
+
+        .transformation-row span {
+
+        color: var(--muted);
+
+        font-size: 0.8rem;
+
+        font-weight: 800;
+
+        }
+
+        .transformation-row.active span {
+
+        color: var(--primary);
+
+        }
+
+        .transformation-row p {
+
+        margin-bottom: 0;
+
+        font-weight: 800;
+
+        }
+
+        .transformation-arrow {
+
+        height: 28px;
+
+        display: grid;
+
+        place-items: center;
+
+        color: var(--primary);
+
+        }
+
+        .lessons-section {
+
+        background: #fff;
+
+        }
+
+        .lessons-list {
+
+        display: grid;
+
+        gap: 34px;
+
+        }
+
+        .lesson-row {
+
+        display: grid;
+
+        grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+
+        align-items: center;
+
+        gap: 66px;
+
+        padding: 28px;
+
+        background: var(--surface-soft);
+
+        border: 1px solid var(--line);
+
+        border-radius: var(--radius-lg);
+
+        }
+
+        .lesson-row.reverse .lesson-media {
+
+        order: 2;
+
+        }
+
+        .lesson-row.reverse .lesson-copy {
+
+        order: 1;
+
+        }
+
+        .lesson-media {
+
+        position: relative;
+
+        min-height: 345px;
+
+        overflow: hidden;
+
+        background: #EFF8D9;
+
+        border-radius: 24px;
+
+        }
+
+        .lesson-media img {
+
+        position: absolute;
+
+        inset: 0;
+
+        z-index: 2;
+
+        width: 100%;
+
+        height: 100%;
+
+        object-fit: cover;
+
+        }
+
+        .lesson-media.is-placeholder img {
+
+        display: none;
+
+        }
+
+        .image-placeholder {
+
+        position: absolute;
+
+        inset: 0;
+
+        display: grid;
+
+        place-content: center;
+
+        justify-items: center;
+
+        overflow: hidden;
+
+        color: var(--primary);
+
+        background:
+
+            linear-gradient(135deg, rgba(243, 255, 214, 0.55), rgba(255, 255, 255, 0.35)),
+
+            repeating-linear-gradient(45deg, #F3FFD6 0 18px, #E9F8BC 18px 36px);
+
+        }
+
+        .image-placeholder::before {
+
+        content: "";
+
+        position: absolute;
+
+        width: 220px;
+
+        height: 220px;
+
+        border: 46px solid rgba(200, 255, 46, 0.08);
+
+        border-radius: 50%;
+
+        }
+
+        .image-placeholder small,
+
+        .image-placeholder code {
+
+        position: relative;
+
+        z-index: 1;
+
+        }
+
+        .image-placeholder small {
+
+        color: #657537;
+
+        font-size: 0.9rem;
+
+        font-weight: 700;
+
+        }
+
+        .image-placeholder code {
+
+        margin-top: 12px;
+
+        padding: 9px 14px;
+
+        color: var(--primary-dark);
+
+        background: rgba(255, 255, 255, 0.74);
+
+        border: 1px solid rgba(200, 255, 46, 0.2);
+
+        border-radius: 10px;
+
+        direction: ltr;
+
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+        font-size: 0.84rem;
+
+        font-weight: 700;
+
+        }
+
+        .lesson-number {
+
+        margin-bottom: 8px;
+
+        color: var(--primary);
+
+        font-size: 0.86rem;
+
+        font-weight: 900;
+
+        }
+
+        .lesson-copy h3 {
+
+        margin-bottom: 16px;
+
+        font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+
+        font-weight: 900;
+
+        }
+
+        .lesson-copy > p:not(.lesson-number) {
+
+        color: var(--muted);
+
+        font-size: 1.02rem;
+
+        }
+
+        .lesson-result {
+
+        margin-top: 24px;
+
+        padding: 18px 20px;
+
+        background: #fff;
+
+        border-right: 4px solid var(--primary);
+
+        border-radius: 12px;
+
+        font-weight: 700;
+
+        }
+
+        .lesson-result span {
+
+        display: block;
+
+        margin-bottom: 2px;
+
+        color: var(--primary);
+
+        font-size: 0.78rem;
+
+        font-weight: 900;
+
+        }
+
+        .lessons-cta {
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        gap: 24px;
+
+        margin-top: 44px;
+
+        padding: 24px 28px;
+
+        background: var(--dark);
+
+        border-radius: var(--radius-md);
+
+        }
+
+        .lessons-cta p {
+
+        margin-bottom: 0;
+
+        color: #fff;
+
+        font-weight: 800;
+
+        }
+
+        .offline-section {
+
+        overflow: hidden;
+
+        background: var(--dark);
+
+        }
+
+        .offline-copy h2,
+
+        .offline-copy > p {
+
+        color: #fff;
+
+        }
+
+        .offline-copy > p {
+
+        color: rgba(255, 255, 255, 0.64);
+
+        }
+
+        .offline-visual {
+
+        position: relative;
+
+        min-height: 420px;
+
+        display: grid;
+
+        place-items: center;
+
+        }
+
+        .offline-visual::before {
+
+        content: "";
+
+        position: absolute;
+
+        width: 330px;
+
+        height: 330px;
+
+        background: radial-gradient(circle, rgba(200, 255, 46, 0.28), transparent 65%);
+
+        }
+
+        .orbit {
+
+        position: absolute;
+
+        border: 1px solid rgba(255, 255, 255, 0.15);
+
+        border-radius: 50%;
+
+        }
+
+        .orbit::after {
+
+        content: "";
+
+        position: absolute;
+
+        width: 13px;
+
+        height: 13px;
+
+        top: 8%;
+
+        left: 18%;
+
+        background: var(--primary);
+
+        border-radius: 50%;
+
+        box-shadow: 0 0 24px rgba(200, 255, 46, 0.8);
+
+        }
+
+        .orbit-one {
+
+        width: 340px;
+
+        height: 340px;
+
+        }
+
+        .orbit-two {
+
+        width: 460px;
+
+        height: 460px;
+
+        }
+
+        .orbit-two::after {
+
+        top: auto;
+
+        left: auto;
+
+        right: 9%;
+
+        bottom: 24%;
+
+        }
+
+        .offline-badge {
+
+        position: relative;
+
+        z-index: 2;
+
+        width: 210px;
+
+        height: 210px;
+
+        display: grid;
+
+        place-content: center;
+
+        color: #fff;
+
+        text-align: center;
+
+        background: rgba(255, 255, 255, 0.08);
+
+        border: 1px solid rgba(255, 255, 255, 0.18);
+
+        border-radius: 50%;
+
+        backdrop-filter: blur(12px);
+
+        }
+
+        .offline-badge strong {
+
+        color: var(--primary);
+
+        font-size: 1.9rem;
+
+        letter-spacing: 0.06em;
+
+        }
+
+        .offline-badge span {
+
+        color: rgba(255, 255, 255, 0.72);
+
+        font-size: 0.92rem;
+
+        }
+
+        .check-list {
+
+        display: grid;
+
+        gap: 12px;
+
+        margin: 28px 0 0;
+
+        padding: 0;
+
+        color: #fff;
+
+        list-style: none;
+
+        }
+
+        .check-list li {
+
+        position: relative;
+
+        padding-right: 30px;
+
+        }
+
+        .check-list li::before {
+
+        content: "✓";
+
+        position: absolute;
+
+        right: 0;
+
+        top: 1px;
+
+        width: 21px;
+
+        height: 21px;
+
+        display: grid;
+
+        place-items: center;
+
+        color: var(--ink);
+
+        background: var(--primary);
+
+        border-radius: 50%;
+
+        font-size: 0.72rem;
+
+        font-weight: 900;
+
+        }
+
+        .instructor-section {
+
+        background: #fff;
+
+        }
+
+        .instructor-grid {
+
+        display: grid;
+
+        grid-template-columns: minmax(320px, 0.82fr) minmax(0, 1.18fr);
+
+        align-items: center;
+
+        gap: 82px;
+
+        }
+
+        .instructor-media {
+
+        position: relative;
+
+        aspect-ratio: 4 / 5;
+
+        overflow: hidden;
+
+        background: var(--primary-soft);
+
+        border: 1px solid rgba(200, 255, 46, 0.16);
+
+        border-radius: var(--radius-lg);
+
+        box-shadow: var(--shadow);
+
+        }
+
+        .instructor-media::after {
+
+        content: "";
+
+        position: absolute;
+
+        right: -85px;
+
+        bottom: -85px;
+
+        width: 230px;
+
+        height: 230px;
+
+        border: 42px solid rgba(200, 255, 46, 0.09);
+
+        border-radius: 50%;
+
+        }
+
+        .instructor-media img {
+
+        position: absolute;
+
+        inset: 0;
+
+        z-index: 2;
+
+        width: 100%;
+
+        height: 100%;
+
+        object-fit: cover;
+
+        }
+
+        .media-path-placeholder {
+
+        position: absolute;
+
+        inset: 0;
+
+        z-index: 1;
+
+        display: grid;
+
+        place-content: center;
+
+        justify-items: center;
+
+        padding: 28px;
+
+        color: #657537;
+
+        text-align: center;
+
+        }
+
+        .media-path-placeholder span {
+
+        margin-bottom: 8px;
+
+        font-size: 0.9rem;
+
+        font-weight: 800;
+
+        }
+
+        .media-path-placeholder code,
+
+        .review-placeholder code {
+
+        padding: 9px 14px;
+
+        color: var(--primary-dark);
+
+        background: rgba(255, 255, 255, 0.8);
+
+        border: 1px solid rgba(200, 255, 46, 0.2);
+
+        border-radius: 10px;
+
+        direction: ltr;
+
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+        font-size: 0.82rem;
+
+        font-weight: 700;
+
+        }
+
+        .instructor-copy h2 {
+
+        margin-bottom: 6px;
+
+        font-size: clamp(2.3rem, 5vw, 4.2rem);
+
+        font-weight: 900;
+
+        letter-spacing: -0.04em;
+
+        }
+
+        .instructor-role {
+
+        margin-bottom: 24px;
+
+        color: var(--primary);
+
+        font-size: 1rem;
+
+        font-weight: 800;
+
+        }
+
+        .instructor-description {
+
+        max-width: 650px;
+
+        color: var(--muted);
+
+        font-size: 1.05rem;
+
+        }
+
+        .instructor-highlights {
+
+        display: grid;
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 14px;
+
+        margin-top: 32px;
+
+        }
+
+        .instructor-highlight {
+
+        padding: 18px;
+
+        background: var(--surface-soft);
+
+        border: 1px solid var(--line);
+
+        border-radius: 16px;
+
+        }
+
+        .instructor-highlight strong {
+
+        display: block;
+
+        margin-bottom: 3px;
+
+        color: var(--primary);
+
+        font-size: 0.82rem;
+
+        }
+
+        .instructor-highlight span {
+
+        font-size: 0.91rem;
+
+        font-weight: 700;
+
+        }
+
+        .reviews-section {
+
+        background: var(--surface-soft);
+
+        }
+
+        .reviews-grid {
+
+        display: grid;
+
+        grid-template-columns: repeat(4, 1fr);
+
+        gap: 18px;
+
+        }
+
+        .review-card {
+
+        position: relative;
+
+        aspect-ratio: 4 / 5;
+
+        overflow: hidden;
+
+        background: #fff;
+
+        border: 1px solid var(--line);
+
+        border-radius: var(--radius-md);
+
+        box-shadow: 0 14px 40px rgba(38, 52, 18, 0.06);
+
+        }
+
+        .review-card img {
+
+        position: absolute;
+
+        inset: 0;
+
+        z-index: 2;
+
+        width: 100%;
+
+        height: 100%;
+
+        padding: 10px;
+
+        object-fit: contain;
+
+        background: #fff;
+
+        }
+
+        .review-placeholder {
+
+        position: absolute;
+
+        inset: 0;
+
+        z-index: 1;
+
+        display: grid;
+
+        place-content: center;
+
+        justify-items: center;
+
+        gap: 10px;
+
+        padding: 22px;
+
+        color: var(--muted);
+
+        text-align: center;
+
+        background:
+
+            linear-gradient(135deg, rgba(243, 255, 214, 0.7), rgba(255, 255, 255, 0.8)),
+
+            #fff;
+
+        }
+
+        .review-placeholder span {
+
+        font-size: 0.86rem;
+
+        font-weight: 800;
+
+        }
+
+        .audience-section {
+
+        background: var(--surface-soft);
+
+        }
+
+        .audience-grid {
+
+        display: grid;
+
+        grid-template-columns: repeat(4, 1fr);
+
+        gap: 18px;
+
+        }
+
+        .audience-card {
+
+        padding: 30px;
+
+        background: #fff;
+
+        border: 1px solid var(--line);
+
+        border-radius: var(--radius-md);
+
+        }
+
+        .audience-card > span {
+
+        display: inline-block;
+
+        margin-bottom: 40px;
+
+        padding: 7px 12px;
+
+        color: var(--primary);
+
+        background: var(--primary-soft);
+
+        border-radius: 999px;
+
+        font-size: 0.78rem;
+
+        font-weight: 900;
+
+        }
+
+        .audience-card h3 {
+
+        margin-bottom: 10px;
+
+        font-size: 1.16rem;
+
+        }
+
+        .audience-card p {
+
+        margin-bottom: 0;
+
+        color: var(--muted);
+
+        font-size: 0.92rem;
+
+        }
+
+        .faq-section {
+
+        background: #fff;
+
+        }
+
+        .faq-grid {
+
+        align-items: start;
+
+        }
+
+        .faq-intro {
+
+        position: sticky;
+
+        top: 120px;
+
+        }
+
+        .faq-list {
+
+        display: grid;
+
+        gap: 12px;
+
+        }
+
+        .faq-list details {
+
+        padding: 0 22px;
+
+        background: var(--surface-soft);
+
+        border: 1px solid var(--line);
+
+        border-radius: 16px;
+
+        }
+
+        .faq-list details[open] {
+
+        border-color: rgba(200, 255, 46, 0.3);
+
+        }
+
+        .faq-list summary {
+
+        position: relative;
+
+        padding: 20px 0 20px 44px;
+
+        cursor: pointer;
+
+        font-weight: 800;
+
+        list-style: none;
+
+        }
+
+        .faq-list summary::-webkit-details-marker {
+
+        display: none;
+
+        }
+
+        .faq-list summary::after {
+
+        content: "+";
+
+        position: absolute;
+
+        left: 0;
+
+        top: 16px;
+
+        width: 30px;
+
+        height: 30px;
+
+        display: grid;
+
+        place-items: center;
+
+        color: var(--primary);
+
+        background: var(--primary-soft);
+
+        border-radius: 9px;
+
+        font-size: 1.2rem;
+
+        transition: transform 180ms ease;
+
+        }
+
+        .faq-list details[open] summary::after {
+
+        transform: rotate(45deg);
+
+        }
+
+        .faq-list details p {
+
+        margin: 0;
+
+        padding: 0 0 22px;
+
+        color: var(--muted);
+
+        }
+
+        .offer-section {
+
+        padding-top: 50px;
+
+        background: #fff;
+
+        }
+
+        .offer-card {
+
+        position: relative;
+
+        display: grid;
+
+        grid-template-columns: 1.3fr 0.8fr;
+
+        align-items: center;
+
+        gap: 70px;
+
+        overflow: hidden;
+
+        padding: 68px;
+
+        color: #fff;
+
+        background:
+
+            linear-gradient(120deg, rgba(25, 21, 18, 0.98), rgba(28, 42, 10, 0.97)),
+
+            var(--dark);
+
+        border-radius: 38px;
+
+        box-shadow: var(--shadow);
+
+        }
+
+        .offer-decoration {
+
+        position: absolute;
+
+        width: 440px;
+
+        height: 440px;
+
+        top: -250px;
+
+        right: -180px;
+
+        border: 70px solid rgba(200, 255, 46, 0.13);
+
+        border-radius: 50%;
+
+        }
+
+        .offer-copy,
+
+        .price-box {
+
+        position: relative;
+
+        z-index: 1;
+
+        }
+
+        .offer-tag {
+
+        display: inline-flex;
+
+        margin-bottom: 18px;
+
+        padding: 7px 14px;
+
+        color: var(--ink);
+
+        background: var(--primary);
+
+        border-radius: 999px;
+
+        font-size: 0.88rem;
+
+        font-weight: 900;
+
+        }
+
+        .offer-copy h2 {
+
+        margin-bottom: 18px;
+
+        font-size: clamp(2rem, 4vw, 3.3rem);
+
+        font-weight: 900;
+
+        }
+
+        .offer-copy > p {
+
+        max-width: 620px;
+
+        color: rgba(255, 255, 255, 0.68);
+
+        }
+
+        .offer-copy ul {
+
+        display: flex;
+
+        flex-wrap: wrap;
+
+        gap: 10px;
+
+        margin: 28px 0 0;
+
+        padding: 0;
+
+        list-style: none;
+
+        }
+
+        .offer-copy li {
+
+        padding: 8px 12px;
+
+        color: rgba(255, 255, 255, 0.78);
+
+        background: rgba(255, 255, 255, 0.07);
+
+        border: 1px solid rgba(255, 255, 255, 0.1);
+
+        border-radius: 999px;
+
+        font-size: 0.8rem;
+
+        font-weight: 700;
+
+        }
+
+        .price-box {
+
+        padding: 30px;
+
+        color: var(--ink);
+
+        background: var(--primary);
+
+        border: 1px solid rgba(255, 255, 255, 0.24);
+
+        border-radius: 26px;
+
+        box-shadow: 0 24px 70px rgba(0, 0, 0, 0.25);
+
+        }
+
+        .price-box > p {
+
+        margin-bottom: 0;
+
+        color: rgba(25, 25, 25, 0.72);
+
+        font-size: 0.78rem;
+
+        }
+
+        .price-box del {
+
+        display: block;
+
+        margin-bottom: 14px;
+
+        color: rgba(25, 25, 25, 0.76);
+
+        font-size: 1.03rem;
+
+        font-weight: 700;
+
+        }
+
+        .price-box > span {
+
+        display: block;
+
+        color: var(--ink);
+
+        font-size: 0.83rem;
+
+        font-weight: 800;
+
+        }
+
+        .price-box > strong {
+
+        display: flex;
+
+        align-items: baseline;
+
+        gap: 8px;
+
+        margin: 2px 0 24px;
+
+        color: var(--ink);
+
+        font-size: 0.96rem;
+
+        }
+
+        .price-box > strong b {
+
+        font-size: clamp(2.7rem, 5vw, 4.3rem);
+
+        line-height: 1.2;
+
+        }
+
+        .price-box > small {
+
+        display: block;
+
+        margin-top: 12px;
+
+        color: rgba(25, 25, 25, 0.74);
+
+        text-align: center;
+
+        font-size: 0.7rem;
+
+        }
+
+        .site-footer {
+
+        padding: 38px 0 110px;
+
+        background: #fff;
+
+        border-top: 1px solid var(--line);
+
+        }
+
+        .footer-inner {
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        gap: 24px;
+
+        }
+
+        .footer-inner > p,
+
+        .footer-inner > small {
+
+        margin-bottom: 0;
+
+        color: var(--muted);
+
+        font-size: 0.82rem;
+
+        }
+
+        .mobile-cta {
+
+        position: fixed;
+
+        right: 12px;
+
+        bottom: 12px;
+
+        left: 12px;
+
+        z-index: 90;
+
+        display: none;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        gap: 14px;
+
+        padding: 10px;
+
+        background: rgba(255, 255, 255, 0.94);
+
+        border: 1px solid var(--line);
+
+        border-radius: 18px;
+
+        box-shadow: 0 15px 45px rgba(28, 17, 11, 0.2);
+
+        backdrop-filter: blur(14px);
+
+        }
+
+        .mobile-cta > span {
+
+        display: grid;
+
+        line-height: 1.35;
+
+        }
+
+        .mobile-cta small {
+
+        color: var(--muted);
+
+        font-size: 0.67rem;
+
+        }
+
+        .mobile-cta strong {
+
+        font-size: 0.95rem;
+
+        }
+
+        .mobile-cta .button {
+
+        min-height: 46px;
+
+        padding: 9px 20px;
+
+        }
+
+        .reveal {
+
+        opacity: 0;
+
+        transform: translateY(26px);
+
+        transition:
+
+            opacity 650ms ease,
+
+            transform 650ms ease;
+
+        }
+
+        .reveal.is-visible {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+        }
+
+        @media (max-width: 1000px) {
+
+        .main-nav {
+
+            display: none;
+
+        }
+
+        .pain-grid,
+
+        .audience-grid {
+
+            grid-template-columns: repeat(2, 1fr);
+
+        }
+
+        .instructor-grid {
+
+            gap: 48px;
+
+        }
+
+        .reviews-grid {
+
+            grid-template-columns: repeat(2, 1fr);
+
+        }
+
+        .about-grid,
+
+        .offline-grid,
+
+        .faq-grid {
+
+            gap: 46px;
+
+        }
+
+        .lesson-row {
+
+            gap: 38px;
+
+        }
+
+        .offer-card {
+
+            gap: 38px;
+
+            padding: 48px;
+
+        }
+
+        }
+
+        @media (max-width: 760px) {
+
+        .container {
+
+            width: min(calc(100% - 28px), var(--container));
+
+        }
+
+        .section {
+
+            padding-block: 76px;
+
+        }
+
+        .site-header .button-small {
+
+            min-height: 42px;
+
+            padding: 8px 16px;
+
+        }
+
+        .hero {
+
+            padding: 72px 0 82px;
+
+        }
+
+        .hero h1 {
+
+            font-size: clamp(2.25rem, 12vw, 3.7rem);
+
+            letter-spacing: -0.04em;
+
+        }
+
+        .hero-actions {
+
+            flex-direction: column;
+
+            gap: 14px;
+
+        }
+
+        .hero-actions .button {
+
+            width: 100%;
+
+        }
+
+        .hero-video-wrap {
+
+            margin-top: 60px;
+
+        }
+
+        .video-heading {
+
+            align-items: start;
+
+            flex-direction: column;
+
+            gap: 4px;
+
+        }
+
+        .video-shell {
+
+            border-width: 5px;
+
+            border-radius: 22px;
+
+        }
+
+        .play-icon {
+
+            width: 58px;
+
+            height: 58px;
+
+            font-size: 1rem;
+
+        }
+
+        .video-placeholder strong {
+
+            font-size: 1rem;
+
+        }
+
+        .pain-grid,
+
+        .audience-grid,
+
+        .about-grid,
+
+        .offline-grid,
+
+        .instructor-grid,
+
+        .faq-grid,
+
+        .offer-card {
+
+            grid-template-columns: 1fr;
+
+        }
+
+        .instructor-media {
+
+            width: min(100%, 520px);
+
+            margin-inline: auto;
+
+        }
+
+        .pain-card {
+
+            min-height: auto;
+
+        }
+
+        .pain-card > span {
+
+            margin-bottom: 18px;
+
+        }
+
+        .about-grid,
+
+        .offline-grid,
+
+        .faq-grid {
+
+            gap: 46px;
+
+        }
+
+        .lesson-row,
+
+        .lesson-row.reverse {
+
+            grid-template-columns: 1fr;
+
+            gap: 28px;
+
+            padding: 18px;
+
+        }
+
+        .lesson-row.reverse .lesson-media,
+
+        .lesson-row.reverse .lesson-copy {
+
+            order: initial;
+
+        }
+
+        .lesson-media {
+
+            min-height: 280px;
+
+        }
+
+        .lessons-cta {
+
+            align-items: stretch;
+
+            flex-direction: column;
+
+        }
+
+        .offline-visual {
+
+            min-height: 360px;
+
+        }
+
+        .orbit-one {
+
+            width: 280px;
+
+            height: 280px;
+
+        }
+
+        .orbit-two {
+
+            width: 360px;
+
+            height: 360px;
+
+        }
+
+        .faq-intro {
+
+            position: static;
+
+        }
+
+        .offer-section {
+
+            padding-top: 34px;
+
+        }
+
+        .offer-card {
+
+            padding: 30px 22px;
+
+            border-radius: 26px;
+
+        }
+
+        .price-box {
+
+            padding: 24px;
+
+        }
+
+        .footer-inner {
+
+            align-items: flex-start;
+
+            flex-direction: column;
+
+        }
+
+        .site-footer {
+
+            padding-bottom: 112px;
+
+        }
+
+        .mobile-cta {
+
+            display: flex;
+
+        }
+
+        }
+
+        @media (max-width: 430px) {
+
+        .brand-copy small {
+
+            display: none;
+
+        }
+
+        .hero-points {
+
+            align-items: stretch;
+
+            flex-direction: column;
+
+        }
+
+        .hero-points li {
+
+            justify-content: center;
+
+        }
+
+        .pain-grid,
+
+        .audience-grid,
+
+        .reviews-grid {
+
+            grid-template-columns: 1fr;
+
+        }
+
+        .section-heading h2,
+
+        .about-copy h2,
+
+        .offline-copy h2,
+
+        .faq-intro h2 {
+
+            font-size: 2rem;
+
+        }
+
+        .lesson-media {
+
+            min-height: 230px;
+
+        }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+        html {
+
+            scroll-behavior: auto;
+
+        }
+
+        *,
+
+        *::before,
+
+        *::after {
+
+            animation-duration: 0.01ms !important;
+
+            animation-iteration-count: 1 !important;
+
+            scroll-behavior: auto !important;
+
+            transition-duration: 0.01ms !important;
+
+        }
+
+        .reveal {
+
+            opacity: 1;
+
+            transform: none;
+
+        }
+
+        }
+
+        
+        /* Booking dialog */
+        .booking-dialog {
+        width: min(460px, calc(100% - 28px));
+        max-height: min(90dvh, 700px);
+        padding: 0;
+        border: 0;
+        border-radius: 24px;
+        background: #fff;
+        color: var(--ink);
+        box-shadow: 0 28px 90px rgba(0, 0, 0, .25);
+        }
+        .booking-dialog::backdrop { background: rgba(15, 22, 10, .72); backdrop-filter: blur(5px); }
+        .booking-form { padding: clamp(22px, 5vw, 34px); display: grid; gap: 14px; }
+        .booking-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+        .booking-heading h2 { margin: 0; font-size: clamp(1.45rem, 5vw, 1.9rem); }
+        .booking-heading p { margin: 7px 0 0; color: #475045; font-size: .91rem; }
+        .booking-close { border: 0; background: #f1f4e9; color: #191919; font-size: 1.8rem; line-height: 1; border-radius: 50%; width: 40px; height: 40px; cursor: pointer; flex: none; }
+        .booking-form label { font-weight: 800; line-height: 1.5; }
+        .booking-form input, .booking-form select {
+        width: 100%; min-height: 48px; padding: 10px 14px; border: 1.5px solid #c6d0b4;
+        border-radius: 12px; color: #191919; background: white;
+        font: inherit; direction: rtl;
+        }
+        .booking-form input:focus, .booking-form select:focus { outline: 3px solid rgba(156, 198, 41, .28); border-color: #587300; }
+        .booking-date { margin: 0; padding: 12px 14px; border-radius: 12px; background: #f3ffd6; color: #324400; font-weight: 700; }
+        .booking-form .button { width: 100%; cursor: pointer; border: 0; text-align: center; justify-content: center; }
+        .booking-hint { margin: -4px 0 0; font-size: .78rem; color: #50574b; text-align: center; }
+
+        </style>
+
+        </head>
+
+        <body>
+
+            <a class="skip-link" href="#main-content">انتقل إلى المحتوى</a>
+
+            <main id="main-content">
+
+            <section class="hero" id="top">
+
+                <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+
+                <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+
+                <div class="container hero-content reveal">
+
+                <p class="eyebrow"><span></span> 3 أيام تغيّر طريقة تعاملك مع نفسك وحياتك</p>
+
+                <h1>
+
+                مش كل حاجة في حياتك محتاجة تتغير…
+
+                    <em>
+
+    أحيانًا أنت بس محتاج تتغير.</em>
+
+                    </h1>
+
+                <p class="hero-lead">
+
+                    3 أيام ممكن يغيروا طريقة كلامك، تفكيرك، تعاملك مع الناس…
+
+                    وطريقة رؤيتك لنفسك.<br>
+
+                    1300 بدل 4000  فقط لأعضاء Plan B <br>
+
+                    1750 لغير الاعضاء   
+
+                </p>
+
+                <div class="hero-actions">
+
+                    <a class="button button-primary whatsapp-link" href="#offer">
+
+                    احجز مكانك في Mys
+
+                    </a>
+
+                </div>
+
+                <ul class="hero-points" aria-label="مميزات الكورس">
+
+                    <li><span>3</span> أيام</li>
+
+                    <li><span>24</span> ساعة تدريب وتطبيق</li>
+
+                    <li><span>75%</span> خصم لأعضاء Plan B</li>
+
+                </ul>
+
+                </div>
+
+                <div class="container hero-video-wrap reveal">
+
+                <div class="video-heading">
+
+                    <div>
+
+                    <p class="section-kicker">رسالة من المدرب</p>
+
+                    <h2>قبل ما تقرر تحضر… اسمعها من المدرب.</h2>
+
+                    </div>
+
+                </div>
+
+                <div class="video-shell" id="videoShell">
+
+                    <iframe
+
+                    src="https://player.mediadelivery.net/play/649628/4d1ed92c-0ecf-4610-b395-01303b1f47e2"
+
+                    title="رسالة المدرب للمشاركين في Mys"
+
+                    loading="lazy"
+
+                    allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture"
+
+                    allowfullscreen
+
+                    ></iframe>
+
+                </div>
+
+                </div>
+
+            </section>
+
+            <section class="pain-section section">
+
+                <div class="container">
+
+                <div class="section-heading centered reveal">
+
+                    <p class="section-kicker">قبل ما تكمل…</p>
+
+                    <h2>خلّينا نسألك شوية أسئلة.</h2>
+
+                    <p>
+
+                    جاوب بينك وبين نفسك؛ لأن أول خطوة في التغيير إنك تشوف بوضوح
+
+                    إيه اللي محتاج تشتغل عليه.
+
+                    </p>
+
+                </div>
+
+                <div class="pain-grid">
+
+                    <article class="pain-card reveal">
+
+                    <span>01</span>
+
+                    <h3>إمتى آخر مرة كنت عايز تقول حاجة وسكت؟</h3>
+
+                    <p>وكام مرة بعدها قلت: “كان نفسي أعرف أرد”؟</p>
+
+                    </article>
+
+                    <article class="pain-card reveal">
+
+                    <span>02</span>
+
+                    <h3>كام مرة وافقت على حاجة مش مقتنع بيها؟</h3>
+
+                    <p>أو كانت عندك فكرة ومقدرتش تعرضها بالطريقة اللي تستحقها؟</p>
+
+                    </article>
+
+                    <article class="pain-card reveal">
+
+                    <span>03</span>
+
+                    <h3>كام مرة اليوم خلص وإنت حاسس إنك معملتش حاجة؟</h3>
+
+                    <p>مع إنك كنت مشغول طول اليوم وبتحاول تلحق كل حاجة.</p>
+
+                    </article>
+
+                    <article class="pain-card reveal">
+
+                    <span>04</span>
+
+                    <h3>كام مرة قابلتك مشكلة ومكنتش عارف تبدأ منين؟</h3>
+
+                    <p>أو فضلت متردد لأنك مش عارف القرار الصح إيه؟</p>
+
+                    </article>
+
+                </div>
+
+                <div class="bridge-message reveal">
+
+                    <p>يمكن المشكلة مش إنك مش قادر…</p>
+
+                    <strong>يمكن بس محدش علمك إزاي.</strong>
+
+                </div>
+
+                </div>
+
+            </section>
+
+            <section class="about-section section" id="about">
+
+                <div class="container about-grid">
+
+                <div class="about-copy reveal">
+
+                    <p class="section-kicker">إنت محتاج إيه؟</p>
+
+                    <h2>مهارات تستخدمها في كل موقف… مش معلومات تنساها بعد التدريب.</h2>
+
+                    <p>
+
+                    إزاي تتكلم وتسمع. إزاي تقول لأ وتتفاوض. إزاي تعرض نفسك وفكرتك.
+
+                    إزاي تاخد قرار، تدير وقتك، تتعامل مع الضغط، وتشتغل وسط فريق.
+
+                    <strong>عشان كده… Mys موجود.</strong>
+
+                    </p>
+
+                    <a class="button button-outline" href="#lessons">اكتشف محاور التدريب</a>
+
+                </div>
+
+                <div class="transformation-card reveal">
+
+                    <p class="card-label">التحول اللي هتشتغل عليه</p>
+
+                    <div class="transformation-row">
+
+                    <span>من</span>
+
+                    <p>سكوت وتردد وضغط</p>
+
+                    </div>
+
+                    <div class="transformation-arrow" aria-hidden="true">↓</div>
+
+                    <div class="transformation-row active">
+
+                    <span>إلى</span>
+
+                    <p>صوت أوضح وقرار أهدى</p>
+
+                    </div>
+
+                    <div class="transformation-row">
+
+                    <span>من</span>
+
+                    <p>وقت بيضيع وفكرة مش بتوصل</p>
+
+                    </div>
+
+                    <div class="transformation-arrow" aria-hidden="true">↓</div>
+
+                    <div class="transformation-row active">
+
+                    <span>إلى</span>
+
+                    <p>تركيز وتأثير وثقة أكبر</p>
+
+                    </div>
+
+                </div>
+
+                </div>
+
+            </section>
+
+            <section class="lessons-section section" id="lessons">
+
+                <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <p class="section-kicker">هتتعلم إيه؟</p>
+
+                    <h2>6 محاور تشتغل بيهم على النسخة اللي نفسك تبقى عليها</h2>
+
+                    <p>
+
+                    مش هتحفظ تعريفات؛ هتتدرب على مهارات تستخدمها في حياتك،
+
+                    علاقاتك، دراستك وشغلك.
+
+                    </p>
+
+                </div>
+
+                <div class="lessons-list">
+
+                    <article class="lesson-row reveal">
+
+                    <div class="lesson-media is-placeholder">
+
+                        <img src="images/time.JPG" alt="">
+
+                    </div>
+
+                    <div class="lesson-copy">
+
+                        <p  class="lesson-number">المحور 01</p>
+
+                        <h3>مهارات التواصل</h3>
+
+                        <p>
+
+                        إنت بتوصل مين أنت… إزاي؟ اتعلم تتكلم بوضوح، تسمع بتركيز،
+
+                        وتفهم اللي قدامك قبل ما تطلب منه يفهمك.
+
+                        </p>
+
+                        <div class="lesson-result">
+
+                        <span style="color: green;">الفرق معاك</span>
+
+                        كلامك يوصل، علاقاتك تتحسن، وسوء الفهم يقل.
+
+                        </div>
+
+                    </div>
+
+                    </article>
+
+                    <article class="lesson-row reverse reveal">
+
+                    <div class="lesson-media is-placeholder">
+
+                        <img src="images/neo.jpg" alt="">
+
+                    </div>
+
+                    <div class="lesson-copy">
+
+                        <p class="lesson-number">المحور 02</p>
+
+                        <h3>مهارات التفاوض</h3>
+
+                        <p>
+
+                        تكسب الصفقة… من غير ما تخسر نفسك. اتعلم تعبّر عن احتياجاتك،
+
+                        تحافظ على حقك، وتوصل لاتفاق أفضل بهدوء وثقة.
+
+                        </p>
+
+                        <div class="lesson-result">
+
+                        <span style="color: green;">الفرق معاك</span>
+
+                        تقول لأ وقت ما تحتاج، وتطلب اللي تستحقه بطريقة أذكى.
+
+                        </div>
+
+                    </div>
+
+                    </article>
+
+                    <article class="lesson-row reveal">
+
+                    <div class="lesson-media is-placeholder">
+
+                        <img src="images/problem.jpg" alt="">
+
+                    </div>
+
+                    <div class="lesson-copy">
+
+                        <p class="lesson-number">المحور 03</p>
+
+                        <h3>العرض والتقديم</h3>
+
+                        <p>
+
+                        خلي الناس تشوف الشخص اللي إنت فعلًا عليه. رتّب فكرتك،
+
+                        قدّمها بحضور، واتعامل مع التوتر وقت الكلام قدام الناس.
+
+                        </p>
+
+                        <div class="lesson-result">
+
+                        <span style="color: green;">الفرق معاك</span>
+
+                        تعرض نفسك وفكرتك بثقة وتأثير أكبر.
+
+                        </div>
+
+                    </div>
+
+                    </article>
+
+                    <article class="lesson-row reverse reveal">
+
+                    <div class="lesson-media is-placeholder">
+
+                        <img src="images/team.jpg" alt="">
+
+                    </div>
+
+                    <div class="lesson-copy">
+
+                        <p class="lesson-number">المحور 04</p>
+
+                        <h3>حل المشكلات واتخاذ القرار</h3>
+
+                        <p>
+
+                        بدل ما تسأل: ليه حصل؟ ابدأ تسأل: أتصرف إزاي؟ حلّل الموقف،
+
+                        قارن البدائل، وخد قرار أوضح في الوقت المناسب.
+
+                        </p>
+
+                        <div class="lesson-result">
+
+                        <span style="color: green;">الفرق معاك</span>
+
+                        تقلّل التردد وتتعامل مع المواقف الصعبة بعقلية منظمة.
+
+                        </div>
+
+                    </div>
+
+                    </article>
+
+                    <article class="lesson-row reveal">
+
+                    <div class="lesson-media is-placeholder">
+
+                        <img src="images/communication.jpg" alt="">
+
+                    </div>
+
+                    <div class="lesson-copy">
+
+                        <p class="lesson-number">المحور 05</p>
+
+                        <h3>إدارة الوقت</h3>
+
+                        <p>
+
+                        مش محتاج يوم أطول… محتاج تستخدم يومك صح. رتّب أولوياتك،
+
+                        قاوم التأجيل، وركّز على اللي فعلًا يقرّبك من هدفك.
+
+                        </p>
+
+                        <div class="lesson-result">
+
+                        <span style="color: green;">الفرق معاك</span>
+
+                        يوم أوضح، ضغط أقل، وإنجاز حقيقي للحاجات المهمة.
+
+                        </div>
+
+                    </div>
+
+                    </article>
+
+                    <article class="lesson-row reverse reveal">
+
+                    <div class="lesson-media is-placeholder">
+
+                        <img src="images/presentation .jpg" alt="">
+
+                    </div>
+
+                    <div class="lesson-copy">
+
+                        <p class="lesson-number">المحور 06</p>
+
+                        <h3>العمل الجماعي وبناء الفريق</h3>
+
+                        <p>
+
+                        مش المهم تشتغل مع مين شبهك… المهم تعرف تشتغل مع المختلف
+
+                        عنك، تفهم دورك، وتشارك في بناء نتيجة مشتركة.
+
+                        </p>
+
+                        <div class="lesson-result">
+
+                        <span style="color: green;">الفرق معاك</span>
+
+                        تعاون أفضل، خلافات أقل، وفريق أقوى.
+
+                        </div>
+
+                    </div>
+
+                    </article>
+
+                </div>
+
+                <div class="lessons-cta reveal">
+
+                    <p>كل محور بيكمّل اللي قبله… وكل تطبيق بيقرّبك خطوة من نفسك.</p>
+
+                    <a class="button button-primary whatsapp-link" href="#offer">
+
+                    احجز مكانك في Mys
+
+                    <span aria-hidden="true">←</span>
+
+                    </a>
+
+                </div>
+
+                </div>
+
+            </section>
+
+            <section class="offline-section section">
+
+                <div class="container offline-grid">
+
+                <div class="offline-visual reveal" aria-hidden="true">
+
+                    <span class="orbit orbit-one"></span>
+
+                    <span class="orbit orbit-two"></span>
+
+                    <div class="offline-badge">
+
+                    <strong>OFFLINE</strong>
+
+                    <span>تجربة مباشرة</span>
+
+                    </div>
+
+                </div>
+
+                <div class="offline-copy reveal">
+
+                    <p class="section-kicker">شكل التجربة</p>
+
+                    <h2>مش هتقعد 3 أيام تسمع.</h2>
+
+                    <p>
+
+                    هتعيش تجربة عملية فيها تفاعل، تطبيق، نقاش، مواقف، تدريب وتحديات.
+
+                    كل حاجة مصممة علشان المهارة تتحول من كلام لشيء تقدر تستخدمه.
+
+                    </p>
+
+                    <ul class="check-list">
+
+                    <li>3 أيام كاملة</li>
+
+                    <li>24 ساعة تدريب وتطبيق</li>
+
+                    <li>تجربة مباشرة مش كورس تقليدي</li>
+
+                    </ul>
+
+                </div>
+
+                </div>
+
+            </section>
+
+            <section class="instructor-section section" id="instructor">
+
+                <div class="container instructor-grid">
+
+                <div class="instructor-media reveal">
+
+                    <img src="images/ahmed.jpeg" alt="">
+
+                </div>
+
+                <div class="instructor-copy reveal">
+
+                    <p class="section-kicker">المدرب</p>
+
+                    <h2>Ahmed Salim</h2>
+
+                    <p class="instructor-role">
+
+                    Life Coach & Professional Certified Coach – ICF
+
+                    </p>
+
+                    <p class="instructor-description">
+
+                    خلال 3 أيام، هيساعدك أحمد سالم تربط المهارات بمواقف حقيقية من
+
+                    حياتك، وتحوّل كل فكرة لتطبيق يساعدك تفهم نفسك، تتواصل بوضوح،
+
+                    وتاخد خطوات أهدى وأكثر ثقة.
+
+                    </p>
+
+                    <div class="instructor-highlights">
+
+                    <div class="instructor-highlight">
+
+                        <strong style="color: green;">مش مجرد شرح</strong>
+
+                        <span>تفاعل وتطبيق ومواقف وتحديات</span>
+
+                    </div>
+
+                    <div class="instructor-highlight">
+
+                        <strong style="color: green;">الهدف الحقيقي</strong>
+
+                        <span>تشتغل على نفسك… عشان إنت</span>
+
+                    </div>
+
+                    </div>
+
+                </div>
+
+                </div>
+
+            </section>
+
+            <section class="reviews-section section" id="reviews">
+
+                <div class="container">
+
+                <div class="section-heading centered reveal">
+
+                    <p class="section-kicker">آراء وتجارب المشاركين</p>
+
+                    <h2>مش محتاج تسمع كلامنا… اسمع الناس اللي عاشوا التجربة.</h2>
+
+                    <p>
+
+                    “دخلت وأنا مش واثق في نفسي…” — “أكتر حاجة فرقت معايا كانت
+
+                    طريقة تفكيري.” — “خرجت من التدريب بشخصية مختلفة.”
+
+                    </p>
+
+                </div>
+
+                <div class="reviews-grid">
+
+                    <article class="review-card reveal">
+
+                        <img src="images/1.jpg" alt="">
+
+                    </article>
+
+                    <article class="review-card reveal">
+
+                        <img src="images/2.jpg" alt="">
+
+                    </article>
+
+                    <article class="review-card reveal">
+
+                        <img src="images/10.jpg" alt="">
+
+                    </article>
+
+                    <article class="review-card reveal">
+
+                        <img src="images/4.jpg" alt="">
+
+                    </article>
+
+                    <article class="review-card reveal">
+
+                        <img src="images/5.jpg" alt="">
+
+                    </article>
+
+                    <article class="review-card reveal">
+
+                        <img src="images/6.jpg" alt="">
+
+                    </article>
+
+                    <article class="review-card reveal">
+
+                        <img src="images/7.jpg" alt="">
+
+                    </article>
+
+                    <article class="review-card reveal">
+
+                        <img src="images/8.jpg" alt="">
+
+                    </article>
+
+                </div>
+
+                </div>
+
+            </section>
+
+            <section class="audience-section section" id="for-whom">
+
+                <div class="container">
+
+                <div class="section-heading centered reveal">
+
+                    <p class="section-kicker">هل Mys ليك؟</p>
+
+                    <h2>فيمكن… Mys معمول عشانك.</h2>
+
+                </div>
+
+                <div class="audience-grid">
+
+                    <article class="audience-card reveal">
+
+                    <span style="color: #000;">صوتك</span>
+
+                    <h3>بتخاف تتكلم قدام الناس</h3>
+
+                    <p>أو عايز تطوّر طريقة عرضك لنفسك وفكرتك.</p>
+
+                    </article>
+
+                    <article class="audience-card reveal">
+
+                    <span style="color: #000;">قراراتك</span>
+
+                    <h3>بتتردد في قراراتك</h3>
+
+                    <p>أو بتواجه مشكلة ومش عارف تبدأ منين.</p>
+
+                    </article>
+
+                    <article class="audience-card reveal">
+
+                    <span style="color: #000;">وقتك</span>
+
+                    <h3>بتأجل حاجات مهمة ووقتك بيتوه</h3>
+
+                    <p>وعندك أهداف لكن مش بتحولها لحركة.</p>
+
+                    </article>
+
+                    <article class="audience-card reveal">
+
+                    <span style="color: #000;">علاقاتك</span>
+
+                    <h3>عايز تتفاوض وتتواصل بشكل أفضل</h3>
+
+                    <p>وتعرف تشتغل وسط فريق وتتعامل مع المختلف عنك.</p>
+
+                    </article>
+
+                </div>
+
+                </div>
+
+            </section>
+
+            <section class="faq-section section" id="faq">
+
+                <div class="container faq-grid">
+
+                <div class="faq-intro reveal">
+
+                    <p class="section-kicker">ليه دلوقتي؟</p>
+
+                    <h2>مش لازم تستنى لما الحياة تجبرك تتعلم.</h2>
+
+                    <p>
+
+                    المهارات دي بتستخدمها دلوقتي: في الجامعة، في شغلك، في علاقاتك،
+
+                    في بيتك، في قراراتك، وفي كل فرصة جاية لك.
+
+                    </p>
+
+                </div>
+
+                <div class="faq-list reveal">
+
+                    <details>
+
+                    <summary>إمتى التدريب؟</summary>
+
+                    <p>8 – 9 – 10 سبتمبر، من الساعة 9 صباحًا إلى 5 مساءً.</p>
+
+                    </details>
+
+                    <details>
+
+                    <summary>فين مكان التدريب؟</summary>
+
+                    <p>
+
+                        نادي الأطباء – شارع البحر الأعظم. التدريب أوفلاين بحضور مباشر.
+
+                    </p>
+
+                    </details>
+
+                    <details>
+
+                    <summary>هتتعلم إيه خلال الـ24 ساعة؟</summary>
+
+                    <p>
+
+                        التواصل، التفاوض، العرض والتقديم، حل المشكلات واتخاذ القرار،
+
+                        إدارة الوقت، والعمل الجماعي وبناء الفريق.
+
+                    </p>
+
+                    </details>
+
+                    <details>
+
+                    <summary>إيه علاقة Mys بـPlan B؟</summary>
+
+                    <p>
+
+                        إنت مش بتبدأ من الصفر. إنت عضو في Plan B: اتعلمت، جربت، غلطت،
+
+                        نجحت، وقعت وقومت. دلوقتي وقت إنك تشتغل على نفسك؛ مش عشان
+
+                        شهادة… عشان إنت.
+
+                    </p>
+
+                    </details>
+
+                </div>
+
+                </div>
+
+            </section>
+
+            <section class="offer-section section" id="offer">
+
+                <div class="container">
+
+                <div class="offer-card reveal">
+
+                    <div class="offer-decoration" aria-hidden="true"></div>
+
+                    <div class="offer-copy">
+
+                    <p style="color: #000;" class="offer-tag">خصم 75% لأعضاء Plan B</p>
+
+                    <h2>مش هنوعدك إن 3 أيام هيغيروا حياتك بالسحر.</h2>
+
+                    <p>
+
+                        لكن ممكن تفهم نفسك أكتر، تتكلم بثقة، تاخد قرارات أهدى،
+
+                        تحترم وقتك، وتتعامل مع المشاكل بشكل مختلف.
+
+                    </p>
+
+                    <ul>
+
+                        <li>3 أيام كاملة من التدريب والتطبيق</li>
+
+                        <li>24 ساعة تجربة عملية</li>
+
+                        <li>مهارات تفضل معاك سنين</li>
+
+                    </ul>
+
+                    </div>
+
+                    <div class="price-box">
+
+                    <p style="font-size: 22px;">السعر الأساسي</p>
+
+                    <del style="font-size: 18px;">4,000 جنيه</del>
+
+                    <span style="text-align: center;font-size: 25px;padding: 10px;">لأعضاء Plan B</span>
+
+                    <span style="background-color: red;text-align: center;padding: 20px;font-size: 25px;color: #fff;"><b>1,300</b> جنيه فقط</span>
+
+                    <a class="button button-light whatsapp-link" href="#">
+
+                        أنا جاهز — احجزلي مكاني
+
+                        <span aria-hidden="true">←</span>
+
+                    </a>
+
+                    <small>وممكن بعد فترة تقول: كويس إني ما فوتش المرة دي.</small>
+
+                    </div>
+
+                </div>
+
+                </div>
+
+            </section>
+
+            </main>
+
+            <footer class="site-footer">
+
+            <div class="container footer-inner">
+
+                <a class="brand footer-brand" href="#top">
+
+                <span class="brand-mark">M</span>
+
+                <span class="brand-copy">
+
+                    <strong>Mys</strong>
+
+                    <small>Make Yourself</small>
+
+                </span>
+
+                </a>
+
+                <p>3 أيام… والمهارات اللي هتتعلمها هتفضل معاك سنين.</p>
+
+                <small>© <span id="year"></span> Mys. جميع الحقوق محفوظة.</small>
+
+            </div>
+
+            </footer>
+
+            <div class="mobile-cta" aria-label="الحجز عبر واتساب">
+
+            <span><small>خصم 75% لأعضاء Plan B</small><strong>1,300 جنيه</strong></span>
+
+            <a class="button button-primary whatsapp-link" href="#">احجز مكانك</a>
+
+            </div>
+
+        
+        <dialog class="booking-dialog" id="booking-dialog" aria-labelledby="booking-title">
+        <form class="booking-form" id="booking-form">
+            <div class="booking-heading">
+            <div>
+                <h2 id="booking-title">احجز مكانك في Make Yourself</h2>
+                <p>اختار محافظتك واكتب بياناتك، وبعدها هنجهز رسالتك على واتساب.</p>
+            </div>
+            <button class="booking-close" type="button" aria-label="إغلاق" id="booking-close">&times;</button>
+            </div>
+            <label for="booking-name">الاسم</label>
+            <input id="booking-name" name="name" type="text" autocomplete="name" maxlength="80" required placeholder="اكتب اسمك" />
+            <label for="booking-phone">رقم الموبايل</label>
+            <input id="booking-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" minlength="10" maxlength="16" required placeholder="01XXXXXXXXX" pattern="[0-9٠-٩۰-۹+\s-]{10,16}" title="اكتب رقم موبايل صحيح" />
+            <label for="booking-governorate">المحافظة</label>
+            <select id="booking-governorate" name="governorate" required>
+            <option value="" disabled selected>اختار محافظتك</option>
+            <option value="cairo">القاهرة — ٢٦، ٢٧، ٢٨ أكتوبر</option>
+            <option value="beheira">البحيرة — ١٢، ١٣، ١٤ أكتوبر</option>
+            <option value="tanta">طنطا — ١٩، ٢٠، ٢١ أكتوبر</option>
+            <option value="sharqia">الشرقية — أقرب دفعة خلال ٩٠ يوم</option>
+            <option value="mansoura">المنصورة — أقرب دفعة خلال ٩٠ يوم</option>
+            </select>
+            <p class="booking-date" id="booking-date" aria-live="polite" hidden></p>
+            <button class="button button-primary" type="submit">إرسال بياناتي على واتساب</button>
+            <p class="booking-hint">هتفتح محادثة واتساب برسالتك جاهزة، اضغط إرسال لتأكيد طلبك.</p>
+        </form>
+        </dialog>
+
+        <script>
+
+        const WHATSAPP_NUMBER = "201097296269";
+    const COURSE_DATES = {
+        cairo: { name: "القاهرة", date: "٢٦، ٢٧، ٢٨ أكتوبر ٢٠٢٦", announced: true },
+        beheira: { name: "البحيرة", date: "١٢، ١٣، ١٤ أكتوبر ٢٠٢٦", announced: true },
+        tanta: { name: "طنطا", date: "١٩، ٢٠، ٢١ أكتوبر ٢٠٢٦", announced: true },
+        sharqia: { name: "الشرقية", date: "سيتم الإعلان عن أقرب دفعة خلال ٩٠ يوم", announced: false },
+        mansoura: { name: "المنصورة", date: "سيتم الإعلان عن أقرب دفعة خلال ٩٠ يوم", announced: false }
+    };
+
+    const bookingDialog = document.getElementById("booking-dialog");
+    const bookingForm = document.getElementById("booking-form");
+    const governorateSelect = document.getElementById("booking-governorate");
+    const datePreview = document.getElementById("booking-date");
+
+    document.querySelectorAll(".whatsapp-link").forEach((link) => {
+        link.href = "#booking-dialog";
+        link.addEventListener("click", (event) => {
+        event.preventDefault();
+        if (!bookingDialog.open) bookingDialog.showModal();
+        document.getElementById("booking-name").focus();
+        });
+    });
+
+    document.getElementById("booking-close").addEventListener("click", () => bookingDialog.close());
+    bookingDialog.addEventListener("click", (event) => {
+        if (event.target === bookingDialog) bookingDialog.close();
+    });
+
+    governorateSelect.addEventListener("change", () => {
+        const selected = COURSE_DATES[governorateSelect.value];
+        datePreview.hidden = !selected;
+        if (selected) datePreview.textContent = `${selected.name}: ${selected.date}`;
+    });
+
+    bookingForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!bookingForm.reportValidity()) return;
+
+        const selected = COURSE_DATES[governorateSelect.value];
+        if (!selected) return;
+        const name = document.getElementById("booking-name").value.trim();
+        const phone = document.getElementById("booking-phone").value.trim();
+        if (!name || !phone) return;
+
+        const intro = selected.announced
+        ? "مرحبًا، أرغب في حجز مكاني في كورس Make Yourself (Mys)."
+        : "مرحبًا، أرغب في التسجيل لمعرفة موعد أقرب دفعة من كورس Make Yourself (Mys).";
+        const message = [
+        intro,
+        `الاسم: ${name}`,
+        `رقم الموبايل: ${phone}`,
+        `المحافظة: ${selected.name}`,
+        `الموعد: ${selected.date}`
+        ].join("\n");
+
+        window.location.assign(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`);
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+        const lessonImages = document.querySelectorAll(".lesson-media img");
+
+        lessonImages.forEach((image) => {
+
+        const media = image.closest(".lesson-media");
+
+        const showImage = () => {
+
+            media.classList.remove("is-placeholder");
+
+        };
+
+        const showPlaceholder = () => {
+
+            media.classList.add("is-placeholder");
+
+        };
+
+        image.addEventListener("load", showImage);
+
+        image.addEventListener("error", showPlaceholder);
+
+        if (image.complete) {
+
+            image.naturalWidth > 0 ? showImage() : showPlaceholder();
+
+        }
+
+        });
+
+        const revealElements = document.querySelectorAll(".reveal");
+
+        if ("IntersectionObserver" in window) {
+
+        const revealObserver = new IntersectionObserver(
+
+            (entries, observer) => {
+
+            entries.forEach((entry) => {
+
+                if (!entry.isIntersecting) return;
+
+                entry.target.classList.add("is-visible");
+
+                observer.unobserve(entry.target);
+
+            });
+
+            },
+
+            { threshold: 0.12 },
+
+        );
+
+        revealElements.forEach((element) => revealObserver.observe(element));
+
+        } else {
+
+        revealElements.forEach((element) => element.classList.add("is-visible"));
+        }
+            </script>
+
+        </body>
+
+        </html>
